@@ -1,0 +1,6 @@
+{
+  "name": "My Finance",
+  "description": "Gelir, gider, banka hesapları, bütçe ve borçlarınızı gerçek zamanlı takip eden kişisel finans yönetim uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
